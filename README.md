@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
-    <img src="assets/lockup-light.svg" alt="Brewser" height="56">
-  </picture>
+  <img src="assets/banner.png" alt="Brewser: skills for driving Brewser" width="100%">
 </p>
 
 <h3 align="center">Agent skills for Brewser, the browser where you watch the agent work.</h3>
